@@ -1,0 +1,14 @@
+TENDERS SYSMEX HTML
+
+Uso mensual
+
+1. Abre Tenders_Sysmex_HTML.exe.
+2. Selecciona el Excel mensual de tenders.
+3. Elige dónde guardar el informe HTML.
+4. Abre el HTML con Edge o Chrome.
+
+El informe incluye un resumen visual, indicadores, tablas por situación y B.S., pestañas SES/SPT, buscador, filtros, ordenación por columnas y enlaces Jira.
+
+La herramienta localiza las tablas por sus encabezados, no por una fila fija. Admite filas añadidas antes de la tabla y cambios en las filas combinadas. En el informe HTML repite la información necesaria para que los filtros no pierdan expedientes o lotes.
+
+El importe reportado suma únicamente valores numéricos. Valores como N/A, NO INDICA o precios unitarios se mantienen en el detalle, pero no se agregan al total.

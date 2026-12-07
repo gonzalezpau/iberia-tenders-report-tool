@@ -1,0 +1,16 @@
+TENDERS SYSMEX FORMATTER
+
+Uso mensual
+
+1. Abre Tenders_Sysmex_Formatter.exe.
+2. Selecciona el Excel mensual de tenders.
+3. Elige dónde guardar el resultado. Por defecto propone el mismo nombre con el sufijo _SYSMEX.
+
+El resultado incluye:
+- Resumen: indicadores, situación, importe reportado y B.S.
+- Tenders SES y Tenders SPT: copias limpias, filtrables y sin combinaciones en las filas de datos.
+- Las hojas originales conservadas como referencia.
+
+La herramienta localiza las tablas por sus encabezados, no por una fila fija. Por eso admite filas añadidas antes de la tabla y cambios en las filas combinadas. En las copias limpias repite la información de las celdas combinadas para que los filtros no pierdan expedientes o lotes.
+
+El importe reportado suma solo valores numéricos. Valores como N/A, NO INDICA o precios unitarios se mantienen en el detalle, pero no se agregan al total.
